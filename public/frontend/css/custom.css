@@ -1,0 +1,71 @@
+.footer-widget a {
+    color: #297088;
+}
+.footer-logo img {
+    height: 60px;
+}
+/* ===== Fix Awards / Latest Blog section visibility ===== */
+
+.latest-blog-five {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    height: auto !important;
+    overflow: visible !important;
+}
+
+ul.list {
+    list-style: circle;
+    padding-left: 18px;
+}
+
+/* Fix AOS animation not triggering on inner pages */
+.latest-blog-five [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* Ensure cards render correctly */
+.latest-blog-five .event-blog-three {
+    position: relative;
+    background: #fff;
+}
+
+/* Prevent parent overflow clipping */
+.latest-blog-five,
+.latest-blog-five .container,
+.latest-blog-five .row {
+    overflow: visible !important;
+}
+/* ===== Fix Testimonials visibility on inner pages ===== */
+
+.testimonials-section {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    overflow: visible !important;
+}
+
+.testimonials-slider {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Slick fallback (when JS not initialized) */
+.testimonials-slider > div {
+    display: inline-block;
+    width: 100%;
+}
+
+/* AOS fix */
+.testimonials-section [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* Prevent height collapse */
+.testimonials-item {
+    min-height: 100%;
+    position: relative;
+}
